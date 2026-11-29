@@ -1,0 +1,67 @@
+{
+  "name": "chile-calc",
+  "version": "0.1.0",
+  "description": "Chilean RUT validation, net salary (sueldo líquido), income tax, boletas de honorarios and IVA. Zero dependencies, typed, with sources for every legal parameter.",
+  "keywords": [
+    "chile",
+    "rut",
+    "sueldo-liquido",
+    "impuesto-unico",
+    "honorarios",
+    "iva",
+    "afp",
+    "payroll",
+    "tax",
+    "uf",
+    "utm"
+  ],
+  "license": "MIT",
+  "author": "Nicoholas Lopetegui <contacto@nicoholas.dev> (https://nicoholas.dev)",
+  "homepage": "https://github.com/TeguiHD/chile-calc#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TeguiHD/chile-calc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TeguiHD/chile-calc/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --target es2020",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
