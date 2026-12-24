@@ -2,7 +2,7 @@
 
 ## 0.1.0 (2026-11-29)
 
-First release, extracted from the calculators on nicoholas.dev.
+First release, extracted from the calculators on devnico.cl.
 
 - RUT: `validateRut`, `isValidRut`, `formatRut`, `cleanRut`, `rutCheckDigit`, `generateRut`.
 - Net salary: `netSalary`, `grossForNet`, `incomeTax`, with `SALARY_RULES` in force from 2026-02-01 and `AFP_COMMISSIONS` as of November 2026.

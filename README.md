@@ -2,7 +2,7 @@
 
 Chilean payroll and tax math for JavaScript: RUT validation, net salary (*sueldo líquido*), monthly income tax, freelance invoices (*boletas de honorarios*) and IVA. No dependencies, fully typed, rounded to the peso the way Chilean documents are, and every legal parameter says where it comes from.
 
-It is the code behind the calculators on [nicoholas.dev](https://nicoholas.dev/herramientas), extracted so other projects can use it.
+It is the code behind the calculators on [devnico.cl](https://devnico.cl/herramientas), extracted so other projects can use it.
 
 ```bash
 npm install chile-calc
@@ -101,4 +101,4 @@ npm run build     # ESM + CommonJS + type declarations in dist/
 
 ## License
 
-MIT, by [Nicoholas Lopetegui](https://nicoholas.dev).
+MIT, by [Nicoholas Lopetegui](https://devnico.cl).
